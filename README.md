@@ -2,8 +2,7 @@
 
 ## Waste Management & Recycling Monitoring System
 
-A Python-based application developed for the
-PES University Hackathon.
+A Python-based application developed for the python Hackathon.
 
 ## Features
 
@@ -29,7 +28,7 @@ PES University Hackathon.
 
 ## Team Members
 
-- Member 1
-- Member 2
-- Member 3
-- Member 4
+- Member 1 Eshwari B Shet
+- Member 2 Jahaan Aara Kankudti
+- Member 3 Impana Krishna
+- Member 4 Hitashini N
